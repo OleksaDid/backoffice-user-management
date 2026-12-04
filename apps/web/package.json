@@ -30,7 +30,7 @@
   },
   "dependencies": {
     "@backoffice/contracts": "0.0.0",
-    "@hookform/resolvers": "7.0.9",
+    "@hookform/resolvers": "7.0.10",
     "@mantine/core": "9.8.2",
     "@mantine/hooks": "9.8.2",
     "@mantine/notifications": "9.8.2",
